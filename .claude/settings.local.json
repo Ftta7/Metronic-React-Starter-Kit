@@ -1,15 +1,7 @@
 {
   "permissions": {
     "allow": [
-      "Bash(npm run dev:*)",
-      "Bash(npm install:*)",
-      "Bash(cat:*)",
-      "Read(//c/Users/LenovoE15/Downloads/themeforest-aZvVDxhL-metronic-responsive-admin-dashboard-template/metronic-v9.2.8/metronic-tailwind-react-starter-kit/typescript/**)",
-      "Read(//c/Users/LenovoE15/Downloads/themeforest-aZvVDxhL-metronic-responsive-admin-dashboard-template/metronic-v9.2.8/metronic-tailwind-react-starter-kit/**)",
-      "Read(//c/Users/LenovoE15/Downloads/themeforest-aZvVDxhL-metronic-responsive-admin-dashboard-template/metronic-v9.2.8/**)",
-      "Bash(git init:*)",
-      "Bash(git add:*)",
-      "Bash(git commit -m \"$(cat <<''EOF''\nInitial commit: Metronic React Starter Kit with RTL support\n\nFeatures:\n- 25+ pre-built responsive layouts\n- RTL/LTR toggle support (via useDirection hook)\n- Dark mode with next-themes\n- TypeScript + React 19\n- Tailwind CSS v4\n- Vite build system\n- Supabase authentication\n- ReUI component library\n- React Router v7\n- Production-ready configuration\n\nCustom additions:\n- Custom useDirection() hook for RTL/LTR switching\n- Enhanced .gitignore for modern React projects\n- Comprehensive README for GitHub template usage\n\n🚀 Ready to use as GitHub template for new projects\nEOF\n)\")"
+      "Bash(git commit:*)"
     ],
     "deny": [],
     "ask": []
